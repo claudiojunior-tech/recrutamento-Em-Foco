@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Política de Privacidade | Emprego Em Foco</title>
+  <meta name="description" content="Como a Emprego Em Foco trata dados pessoais no site e no Gerador de Currículo, conforme a LGPD." />
+  <meta name="theme-color" content="#05075E" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Emprego Em Foco | Recrutamento Estratégico que Gera Resultados" />
+  <meta property="og:description" content="Recrutamento & Seleção e divulgação de vagas em 400 grupos. Atuação em todo o Estado de Goiás." />
+  <meta property="og:image" content="assets/logo-emprego-em-foco.jpg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Favicon (logo Emprego Em Foco) -->
+  <link rel="icon" type="image/png" href="assets/logo-icone.png" />
+  <link rel="apple-touch-icon" href="assets/logo-icone.png" />
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet" />
+
+  <!-- Ícones de marcas (WhatsApp, Instagram, redes sociais) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: '#03043F', 900: '#05075E', 800: '#0C0F7C', 700: '#1519A0' },
+            gold: { DEFAULT: '#2BDB3C', 300: '#6BF27A', 600: '#19B92E', 700: '#0B7A20' },
+            ice: '#F8FAFC',
+            cream: '#F3E8BC',
+            teal: { brand: '#01B39D' },
+            sun: '#FDE101',
+            ink: '#1E293B',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Montserrat', 'Inter', 'system-ui', 'sans-serif'],
+            script: ['Pacifico', 'cursive'],
+          },
+          boxShadow: {
+            soft: '0 8px 24px -12px rgba(5, 7, 94, 0.16)',
+            lift: '0 20px 44px -20px rgba(5, 7, 94, 0.32)',
+            gold: '0 10px 24px -12px rgba(43,219,60, 0.55)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    html, body { overflow-x: clip; }
+    body { -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+
+    .bg-gold-grad { background-image: linear-gradient(135deg, #19B92E 0%, #6BF27A 50%, #19B92E 100%); background-size: 200% 200%; transition: background-position .5s ease, box-shadow .3s ease, transform .3s ease; }
+    .bg-gold-grad:hover { background-position: 100% 0; }
+    .text-gold-grad { background-image: linear-gradient(135deg, #19B92E, #6BF27A 55%, #2BDB3C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+    .hero-bg {
+      background-color: #05075E;
+      background-image:
+        radial-gradient(60rem 30rem at 85% -10%, rgba(43,219,60,.14), transparent 60%),
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size: auto, 48px 48px, 48px 48px;
+    }
+    .navy-pattern {
+      background-color: #05075E;
+      background-image: radial-gradient(50rem 24rem at 100% 0%, rgba(43,219,60,.10), transparent 60%);
+    }
+
+    /* Ícone em círculo azul-marinho com borda verde */
+    .icon-ring { display:flex; align-items:center; justify-content:center; border-radius:9999px; background:#05075E; border:2px solid #2BDB3C; color:#6BF27A; flex-shrink:0; }
+
+    .ig-grad { background: linear-gradient(45deg, #F58529, #DD2A7B 45%, #8134AF 75%, #515BD4); }
+
+    /* Animações de entrada (só ativas quando o JS carrega) */
+    .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+
+    @keyframes bump { 0% { transform: scale(1); } 40% { transform: scale(1.03); } 100% { transform: scale(1); } }
+    .bump { animation: bump .3s ease; }
+
+    .nav-link.active { color: #6BF27A; }
+    .nav-link.active::after { transform: scaleX(1); }
+    .nav-link::after { content:''; position:absolute; left:0; right:0; bottom:-6px; height:2px; background:#2BDB3C; transform: scaleX(0); transition: transform .3s ease; border-radius: 2px; }
+    .nav-link:hover::after { transform: scaleX(1); }
+
+    /* Radio tiles do simulador */
+    .cat-input:checked + .cat-tile { border-color: #2BDB3C; background: #EFFFF1; box-shadow: 0 0 0 3px rgba(43,219,60,.18); }
+    .cat-input:checked + .cat-tile .cat-check { background: #2BDB3C; border-color: #2BDB3C; color: #05075E; }
+    .cat-input:focus-visible + .cat-tile { outline: 3px solid #0C0F7C; outline-offset: 2px; }
+
+    .wa-disabled { opacity: .45; pointer-events: none; filter: grayscale(.3); }
+
+    /* Seletor de serviço (Recrutamento x Divulgação) */
+    .svc-pill { transition: transform .35s cubic-bezier(.3,.7,.2,1); }
+    .svc-switch[data-active="dv"] .svc-pill { transform: translateX(100%); }
+    .svc-tab { color: #475569; transition: color .25s ease; }
+    .svc-tab:hover { color: #05075E; }
+    .svc-tab[aria-selected="true"] { color: #fff; }
+    .svc-tab[aria-selected="true"] i, .svc-tab[aria-selected="true"] svg { color: #6BF27A; }
+    .svc-tab:focus-visible { outline: 3px solid #2BDB3C; outline-offset: 2px; }
+    @keyframes panel-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .panel-in { animation: panel-in .45s cubic-bezier(.2,.7,.2,1); }
+
+    /* Planos de divulgação no simulador */
+    .dv-input:checked + .dv-tile { border-color: #2BDB3C; background: #EFFFF1; box-shadow: 0 0 0 3px rgba(43,219,60,.18); }
+    .dv-input:checked + .dv-tile .cat-check { background: #2BDB3C; border-color: #2BDB3C; color: #05075E; }
+    .dv-input:focus-visible + .dv-tile { outline: 3px solid #0C0F7C; outline-offset: 2px; }
+    .num-field::-webkit-outer-spin-button, .num-field::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+    .num-field { -moz-appearance: textfield; appearance: textfield; }
+
+    /* FAQ */
+    .faq summary { list-style: none; cursor: pointer; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq .faq-icon { transition: transform .3s ease, background-color .3s ease; }
+    .faq[open] .faq-icon { transform: rotate(45deg); background: #2BDB3C; color: #05075E; }
+    .faq[open] { box-shadow: 0 20px 44px -24px rgba(5, 7, 94, 0.30); border-color: rgba(43,219,60,.55); }
+    .faq[open] .faq-body { animation: panel-in .35s ease; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      .bump { animation: none; }
+    }
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    .legal h2 { font-family: Montserrat, Inter, sans-serif; font-weight: 800; color: #05075E; font-size: 1.25rem; margin: 2.2rem 0 .6rem; }
+    .legal h3 { font-weight: 700; color: #05075E; margin: 1.4rem 0 .4rem; }
+    .legal p, .legal li { color: #334155; line-height: 1.75; font-size: .97rem; }
+    .legal ul { list-style: disc; padding-left: 1.3rem; margin: .5rem 0; }
+    .legal li { margin: .25rem 0; }
+    .legal a { color: #0B7A20; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .legal strong { color: #1E293B; }
+  </style>
+</head>
+<body class="bg-ice font-sans text-ink">
+  <header class="bg-navy-900 text-white">
+    <div class="mx-auto flex h-16 max-w-4xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-[72px]">
+      <a href="/" class="flex items-center gap-2.5" aria-label="Emprego Em Foco — página inicial">
+        <img src="assets/logo-icone.png" alt="" width="44" height="44" class="h-10 w-10 shrink-0" />
+        <span class="leading-none">
+          <span class="block font-display text-base font-extrabold tracking-[0.12em] text-cream">EMPREGO</span>
+          <span class="-mt-0.5 block font-script text-[15px] leading-tight text-gold">Em Foco</span>
+        </span>
+      </a>
+      <a href="/" class="inline-flex items-center gap-2 rounded-xl border border-white/20 px-4 py-2 text-sm font-semibold text-white/90 transition hover:border-gold hover:text-white">&larr; Voltar ao site</a>
+    </div>
+  </header>
+  <main class="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
+    <p class="text-xs font-bold uppercase tracking-widest text-gold-700">Documento legal</p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold leading-tight text-navy-900 sm:text-4xl">Política de Privacidade</h1>
+    <p class="mt-3 text-sm text-slate-500">Última atualização: 5 de dezembro de 2026</p>
+    <article class="legal mt-6 rounded-2xl bg-white p-6 shadow-soft ring-1 ring-slate-200 sm:p-10">
+
+<p>Esta Política explica como a Emprego Em Foco trata dados pessoais no site <a href="https://empregoemfoco.com">empregoemfoco.com</a> e no Gerador de Currículo (<a href="https://curriculo.empregoemfoco.com">curriculo.empregoemfoco.com</a>), em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 – LGPD).</p>
+
+<h2>1. Quem é o controlador dos dados</h2>
+<p><strong>70.376.613 MARIZETE DAS NEVES CARDOSO</strong>, inscrita no CNPJ sob o nº <strong>70.376.613/0001-03</strong>, com sede em Goiânia – GO, que atua com o nome <strong>Emprego Em Foco</strong> (“Emprego Em Foco”, “nós”).</p>
+
+<h2>2. Quais dados tratamos</h2>
+<h3>2.1 Empresas que contratam nossos serviços</h3>
+<p>Quando você entra em contato pelo WhatsApp ou pelas redes sociais, tratamos os dados que você nos envia: nome, telefone, nome da empresa, CNPJ, informações da vaga e dados necessários para orçamento, contrato e cobrança.</p>
+<h3>2.2 Candidatos que enviam currículo para vagas</h3>
+<p>Quando você se candidata a uma vaga divulgada por nós, tratamos os dados do seu currículo (nome, contato, cidade, formação, experiências e outras informações que você decidir incluir) para triagem e encaminhamento ao processo seletivo da empresa contratante.</p>
+<h3>2.3 Usuários do Gerador de Currículo</h3>
+<ul>
+  <li><strong>Dados do currículo:</strong> nome, contato, cidade, cargo desejado, formação, experiências, cursos, habilidades e foto, se você enviar.</li>
+  <li><strong>Arquivo de currículo enviado para importação:</strong> é lido apenas para extrair as informações e <strong>não fica guardado</strong> em nossos servidores. Antes do envio à inteligência artificial, e-mail, telefone e CPF são retirados do texto automaticamente.</li>
+  <li><strong>Dados da compra:</strong> nome, e-mail, pacote escolhido, valor e situação do pagamento. O <strong>CPF</strong> é pedido somente porque o banco exige para emitir o Pix: ele é enviado ao Asaas e <strong>não é armazenado</strong> pela Emprego Em Foco.</li>
+  <li><strong>Dados técnicos:</strong> endereço IP e registros de acesso, usados para segurança e para evitar abusos.</li>
+</ul>
+
+<h2>3. Para que usamos os dados e com qual base legal</h2>
+<ul>
+  <li><strong>Prestar o serviço contratado</strong> (recrutamento, divulgação de vagas, geração e liberação do currículo): execução de contrato (art. 7º, V, da LGPD).</li>
+  <li><strong>Encaminhar o candidato ao processo seletivo</strong> da vaga em que ele se inscreveu: execução de procedimentos preliminares a contrato, a pedido do titular (art. 7º, V).</li>
+  <li><strong>Processar pagamentos e cumprir obrigações fiscais:</strong> cumprimento de obrigação legal (art. 7º, II) e execução de contrato.</li>
+  <li><strong>Segurança, prevenção a fraudes e registros de acesso:</strong> legítimo interesse (art. 7º, IX) e Marco Civil da Internet (Lei nº 12.965/2014).</li>
+  <li><strong>Atendimento e suporte:</strong> execução de contrato e legítimo interesse.</li>
+</ul>
+<p>Não vendemos dados pessoais e não usamos seus dados para publicidade de terceiros.</p>
+
+<h2>4. Com quem compartilhamos</h2>
+<ul>
+  <li><strong>Empresas contratantes:</strong> recebem os currículos dos candidatos que se inscreveram nas vagas delas.</li>
+  <li><strong>Asaas Gestão Financeira:</strong> processa os pagamentos por Pix e cartão.</li>
+  <li><strong>Google (Gemini):</strong> serviço de inteligência artificial usado para redigir o currículo, sem e-mail, telefone ou CPF.</li>
+  <li><strong>Provedores de hospedagem e banco de dados</strong> (Render e Neon), que guardam o site e os currículos gerados.</li>
+  <li><strong>Autoridades públicas</strong>, quando houver obrigação legal ou ordem judicial.</li>
+</ul>
+<p>Alguns desses fornecedores podem armazenar dados fora do Brasil. Nesses casos, a transferência ocorre para a execução do serviço que você solicitou e com as garantias previstas na LGPD.</p>
+
+<h2>5. Por quanto tempo guardamos</h2>
+<ul>
+  <li><strong>Currículos do Gerador:</strong> enquanto forem necessários para você acessar e baixar o seu currículo, ou até você pedir a exclusão.</li>
+  <li><strong>Registros de compra:</strong> pelo prazo exigido pela legislação fiscal e contábil.</li>
+  <li><strong>Registros de acesso:</strong> por 6 meses, conforme o Marco Civil da Internet.</li>
+  <li><strong>Currículos de candidatos a vagas:</strong> durante o processo seletivo e por até 12 meses, para novas oportunidades compatíveis, salvo pedido de exclusão.</li>
+</ul>
+
+<h2>6. Armazenamento no navegador</h2>
+<p>O Gerador de Currículo guarda no seu próprio navegador (armazenamento local) o rascunho e a chave de acesso dos seus currículos, para você não perder o que preencheu. Não usamos cookies de publicidade. Você pode apagar esses dados limpando os dados de navegação do site.</p>
+
+<h2>7. Seus direitos</h2>
+<p>Você pode, a qualquer momento e sem custo, pedir: confirmação de que tratamos seus dados; acesso; correção; anonimização, bloqueio ou eliminação de dados desnecessários; portabilidade; eliminação dos dados tratados com base no consentimento; informação sobre compartilhamentos; e revisão de decisões automatizadas. Também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<p>Para exercer seus direitos, fale com o nosso encarregado pelo tratamento de dados:</p>
+<ul>
+  <li>WhatsApp: <a href="https://wa.me/5562993411083" target="_blank" rel="noopener">(62) 99341-1083</a></li>
+  <li>E-mail: <a href="mailto:empregoemfocogyn@gmail.com">empregoemfocogyn@gmail.com</a></li>
+</ul>
+<p>Respondemos em até 15 dias.</p>
+
+<h2>8. Segurança</h2>
+<p>Usamos conexão criptografada (HTTPS), chaves de acesso individuais para cada currículo, limite de tentativas e acesso restrito ao painel administrativo. Nenhum sistema é totalmente imune a falhas; se ocorrer um incidente de segurança relevante, comunicaremos os titulares afetados e a ANPD, conforme a lei.</p>
+
+<h2>9. Alterações desta Política</h2>
+<p>Podemos atualizar esta Política. A data no topo indica a versão em vigor. Mudanças importantes serão avisadas no site.</p>
+
+    </article>
+    <p class="mt-8 text-center text-sm text-slate-500"><a class="font-semibold text-gold-700 underline" href="/privacidade.html">Política de Privacidade</a> · <a class="font-semibold text-gold-700 underline" href="/termos.html">Termos de Uso</a></p>
+  </main>
+  <footer class="bg-navy-950 text-white/60">
+    <div class="mx-auto max-w-4xl px-4 py-6 text-center text-xs leading-relaxed sm:px-6">
+      © 2026 Emprego Em Foco · 70.376.613 MARIZETE DAS NEVES CARDOSO · CNPJ 70.376.613/0001-03<br>Goiânia – GO
+    </div>
+  </footer>
+</body>
+</html>
